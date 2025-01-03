@@ -1,6 +1,6 @@
 [Home](Home) / [Functional Specifications](Functional-Specifications)
 
-Functional Specifications outline the Timetable Viewer's expected behavior and functionalities. They also providing a clear guide for developers and stakeholders to ensure the final product meets user needs and function as intended. 
+Functional Specifications outline the Open Timetable Cloud's expected behavior and functionalities. They also providing a clear guide for developers and stakeholders to ensure the final product meets user needs and function as intended. 
 
 ## Header `HP`
 
@@ -113,10 +113,10 @@ This area is restrictured to the `Timetable Staff` and `System Administrators`. 
   * Toggle the Draft `On/Off` status for the Draft mode. The General and Student toggles must be both `Off` when switching the Draft toggle to `Off`, providing access to the Lectures, Venues, Departments timetables only to Academic Departments, Timetable Staff and System Administrators. This is allow the authorised pesonnell to review the draft version of the timetables. This depends on the information available from the SSO account.
 
 - Sync Now `HP`
-  * This is an on-demand button to manually trigger the syncronisation between the several timetable data sources and the Timetable Viewer staging area. Once synced, the staging data is automatically normalised and stored into the live Timetable Viewer database, ready for consumption.
+  * This is an on-demand button to manually trigger the syncronisation between the several timetable data sources and the application staging area. Once synced, the staging data is automatically normalised and stored into the live application database, ready for consumption.
 
 - Suspend Sync `HP`
-  * This is an on-demand button to manually suspend the automated syncronisation between the several timetable data sources and the Timetable Viewer staging area. This allows the Timetables Staff to freeze the timetable data.
+  * This is an on-demand button to manually suspend the automated syncronisation between the several timetable data sources and the application staging area. This allows the Timetables Staff to freeze the timetable data.
 
 - Sync Logs + Rollback `MP`
   * Logs of scheduled and on-demand sync precesses with the timestamp and status information. Each record features the option to rollback the timetable data to the selected point in time.

@@ -74,7 +74,7 @@ The Students timetable is a personalized timetable. The student is required to l
 - **Step 4** - Select Period(s) (All / Semesters / Weeks)
 
 **Steward obs.** `LP`
-- A future enhancement for the Timetable Viewer is to expand its capabilities to support personalized entries. This could include recording tutorials, practicals, sports, and social activities, allowing students to have a comprehensive and customized timetable. By incorporating these rich features into the mobile app, Timetable Viewer would become the central calendar hub for students, seamlessly integrating their academic, extracurricular, and personal schedules. This enhancement would not only improve user experience but also foster better time management and organization for students, making it an indispensable tool in their daily lives.
+- A future enhancement for the application is to expand its capabilities to support personalized entries. This could include recording tutorials, practicals, sports, and social activities, allowing students to have a comprehensive and customized timetable. By incorporating these rich features into the mobile app, Open Timetable Cloud would become the central calendar hub for students, seamlessly integrating their academic, extracurricular, and personal schedules. This enhancement would not only improve user experience but also foster better time management and organization for students, making it an indispensable tool in their daily lives.
 
 **Sponsor obs.**
 - The period should default to the current week of the year without auto-generating the timetable.
@@ -166,7 +166,7 @@ Adopting a mobile-first approach, the development of a mobile app is highly bene
 
 **Steward obs.**
 
-To stay ahead of future technological trends, integrating AI into the Timetable Viewer could significantly enhance its service management and offerings. The following use cases illustrate potential future applications of AI:
+To stay ahead of future technological trends, integrating AI into the Open Timetable Cloud could significantly enhance its service management and offerings. The following use cases illustrate potential future applications of AI:
 
 - **Context Awareness**: Implement AI-driven notifications that remind students of upcoming events and deadlines, tailored to their schedules and locations. This feature would ensure students never miss important activities and can plan their day more efficiently.
   
@@ -174,7 +174,7 @@ To stay ahead of future technological trends, integrating AI into the Timetable 
   
 - **Affinity Study Groups**: Leverage AI to identify and suggest study groups based on students' academic interests, courses, and learning styles. By connecting students with similar study needs and preferences, this feature would facilitate collaborative learning and peer support, enhancing the overall educational experience.
 
-Integrating these AI-driven features would not only keep Timetable Viewer at the forefront of educational technology but also provide students with a more personalized, efficient, and supportive learning environment.
+Integrating these AI-driven features would not only keep Open Timetable Cloud at the forefront of educational technology but also provide students with a more personalized, efficient, and supportive learning environment.
 
 
 
