@@ -29,10 +29,10 @@ The application must meet the accessibility standard [WCAG 2.1](https://www.w3.o
 The application must support a multilingual user interface. The system will default to the browser's language setting, but users must be able to change and retain their preferred language.
 
 **Steward obs.**
--Registered users (i.e., students, staff, administrators) will be able to save their preferred language in their profile.
--Public users (i.e., prospective students, parents) will be able to retain their chosen language using an essential cookie.
--English will serve as the system's default and fallback language, as well as the basis for translation into additional languages.
--Ideally, the application should enable a multilingual data source aligned with the selected user interface.
+- Registered users (i.e., students, staff, administrators) will be able to save their preferred language in their profile.
+- Public users (i.e., prospective students, parents) will be able to retain their chosen language using an essential cookie.
+- English will serve as the system's default and fallback language, as well as the basis for translation into additional languages.
+- Ideally, the application should enable a multilingual data source aligned with the selected user interface.
 
 **Sponsor obs.**
 - Initially, the system will require support for English and Irish `HP`. Further languages can be considered `LP`.
