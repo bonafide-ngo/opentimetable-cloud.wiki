@@ -1,6 +1,6 @@
 [Home](Home) / [Data Architecture](Data-Architecture)
 
-This page presents and compare several data architecture options to syncronise, normalise and integrate the different data sources with the Timetable Viewer. The data process can work in 2 ways, as a `GET` where the Timetable Viewer fetches the source data, or `PUT` where the source data is pushed to the Timetable Viewer:
+This page presents and compare several data architecture options to syncronise, normalise, denormalise and integrate bespoke data sources with the **Open Timetable Cloud** application when the [Open Timetable Standard](https://github.com/bonafide-ngo/opentimetable-standard) is not a source option. The data process can work in 2 ways, as a `GET` where the application fetches the source data, or `PUT` where the source data is pushed to the application:
 
 - The `Option 1. PUT - CSV Upload` is recommended only for Sponsors with few and limited infrastructure resources, like working on files (ie. Excel / CSV) rather than availing of databases. 
 - The `Option 2. PUT - ETL` and `Option 4. GET - Sync` are the preferable implementations as they offer the best balance of security, autonomy, resilience, scalability, perfomance and maintenance when either an ETL solution is available or a SaaS / Cloud solution is preferable. See the `Effort Matrix` and `Responsability Matrix` for both options.
@@ -32,7 +32,7 @@ This page presents and compare several data architecture options to syncronise, 
 
 ## Option 1. PUT - CSV Upload
 
-The Timetable Staff will need to generate autonomously the required data in CSV format and upload it through the Timetable Viewer - Admin Panel. The data required could be generated through reports created by the Sponsor. Upon upload, an automated process will commence to ingest and transform the data and make it available for the Timetable Viewer.
+The Timetable Staff will need to generate autonomously the required data in CSV format and upload it through the Open Timetable Cloud - Admin Panel. The data required could be generated through reports created by the Sponsor. Upon upload, an automated process will commence to ingest and transform the data and make it available for the application.
 
 ### Pros
 - The refresh rate is determined by the Timetable Staff
@@ -49,11 +49,11 @@ The Timetable Staff will need to generate autonomously the required data in CSV 
 
 ## Option 2. PUT - ETL (Extract Transform and Load)
 
-The Timetable Staff's Sponsor will create an ETL job to load the required data to the remote Timetable Viewer Staging Database. This will be a scheduled job. Upon completion of insertion of data an automated process will commence to ingest and transform the data and make it available for the Timetable Viewer
+The Timetable Staff's Sponsor will create an ETL job to load the required data to the remote application staging database. This will be a scheduled job. Upon completion of insertion of data an automated process will commence to ingest and transform the data and make it available for the application
 
 ### Pros
 - Automated scheduled job with a rate determined by the Sponsor
-- Stable data-write between the data sources and the Timetable Viewer Staging database
+- Stable data-write between the data sources and the application staging database
 - The Timetable Staff can access some extra features:
   * Rollback the timetable data to a specific point in time (aka `time-machine`)
   * Suspend option to freeze timetable data
@@ -74,7 +74,7 @@ The Timetable Staff's Sponsor will create an ETL job to load the required data t
 
 ## Option 3. GET - Live Feed
 
-A secure VPN connection is created between the Sponsor and the Timetable Viewer infrastructure. The required data is available through a series of views that are consumed by the Timetable Viewer as a Live Feed. All users' data requests must pass trough the VPN.
+A secure VPN connection is created between the Sponsor and the Open Timetable Cloud infrastructure. The required data is available through a series of views that are consumed by the application as a Live Feed. All users' data requests must pass trough the VPN.
 
 ### Pros
 - No data ingestion
@@ -95,8 +95,8 @@ A secure VPN connection is created between the Sponsor and the Timetable Viewer 
 
 ## Option 4. GET - Sync
 
-A secure VPN connection is created between the Sponsor and the Timetable Viewer infrastructure.
-The Timetable Viewer will be configured to have both a scheduled ingest of data and the option for on-demand synch of data through the Timetable Viewr - Admin Panel. The data will be consumed into a staging database and an automated process will commence to ingest and transform the data and make it available for the Timetable Viewer.
+A secure VPN connection is created between the Sponsor and the Open Timetable Cloud infrastructure.
+The application will be configured to have both a scheduled ingest of data and the option for on-demand synch of data through the Timetable Viewr - Admin Panel. The data will be consumed into a staging database and an automated process will commence to ingest and transform the data and make it available for the application.
 
 ### Pros
 - Automated scheduled job with a configurable rate
