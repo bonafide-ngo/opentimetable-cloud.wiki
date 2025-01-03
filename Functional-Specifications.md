@@ -1,0 +1,123 @@
+[Home](Home) / [Functional Specifications](Functional-Specifications)
+
+Functional Specifications outline the Timetable Viewer's expected behavior and functionalities. They also providing a clear guide for developers and stakeholders to ensure the final product meets user needs and function as intended. 
+
+## Header `HP`
+
+A consistent header is provided across all system pages. The header provides 3 content types:
+
+- Logo
+- Navigation
+- Language selector
+
+## Footer `HP`
+
+A consistent footer is provided across all system pages. The footer provides 5 content types, each of them having a configurable list of links. Examples:
+
+- Logo 
+- Legal
+  * Link to the institutional website
+  * Terms of Service
+  * Privacy Policy
+  * License
+- Timetables
+  * Lectures
+  * Venues
+  * Departments
+  * Student
+- Support
+  * Contact us
+  * Open Source code
+  * Report a bug
+- Follow us 
+  * Facebook
+  * Twitter
+  * LinkedIn
+  * YouTube
+
+## Landing Page `HP`
+
+The Landing Page, aka Home, is the main entry point to the application. It provides the main navigation menu with easily and intuitive selectable cards, allowing users to understand the available timetable options:
+
+- Lectures
+- Venues
+- Departments
+- Students
+
+Links to ancillary resources can be configured. Examples:
+
+- Sudent Guide
+- Department Guide
+- Venues and Campus Map
+- Courses
+- Contac us
+
+`Optional` Links to **Google Play** and **App Store** to download the relevant mobile app
+
+## Lectures `HP`
+
+The Lectures timetable has an unrestricted access and it allows a public user to search by most courses that are offered by the educational institute. The page presents a brief introductory text, followed by a multi-step process in a hierarchical order:
+
+- Step 1 - Select Course
+- Step 2 - Select Period(s) (All / Semesters / Weeks)
+- Step 3 - Select Module(s)
+
+On submission, the selected criteria get presented in read-only mode and the timetable rendered using a responsive output with tab-days. The user can change the previously selected steps, view the full-week timetable, share or print the timetable.
+
+## Venues `HP`
+
+The Venues timetable has an unrestricted access and it allows a public user to search the timetable by venue. The page presents a brief introductory text, followed by a multi-step process in a hierarchical order:
+
+Step 1 - Select Venue(s)
+Step 2 - Select Period(s) (All / Semesters / Weeks)
+
+On submission, the selected criteria get presented in read-only mode and the timetable rendered using a responsive output with tab-days. The user can change the previously selected steps, view the full-week timetable, share or print the timetable.
+
+**Sponsor Obs.** `LP`
+Restrict access to the `Academic Departments`. This depends on the information available from the SSO account.
+
+## Departments `HP`
+
+The Departments timetable has an unrestricted access and it allows a public user to search the timetable by department. The page presents a brief introductory text, followed by a multi-step process in a hierarchical order:
+
+Step 1 - Select Department(s)
+Step 2 - Select Course(s)
+Step 3 - Select Programme(s)
+Step 4 - Select Period(s) (All / Semesters / Weeks)
+
+On submission, the selected criteria get presented in read-only mode and the timetable rendered using a responsive output with tab-days. The user can change the previously selected steps, view the full-week timetable, share or print the timetable.
+
+## Students `HP`
+
+Access to the Students timetable is a permitted only to registered students. The student is required to login using their Single Sing-On (SSO) credentials. The page presents a brief introductory text, followed by a single-step process:
+
+Step 4 - Select Period(s) (All / Semesters / Weeks)
+
+On submission, the selected criteria get presented in read-only mode and the timetable rendered using a responsive output with tab-days. The user can change the previously selected step, view the full-week timetable or print the timetable. 
+
+`N.B.` A student timetable is a personal resource and it is not possible to directly share it. 
+
+## Management
+
+This area is restrictured to the `Timetable Staff` and `System Administrators`. Here is possible to perform the following essential and routing business operations:
+
+- General `HP`
+  * Toggle the General `On/Off` status for all timetables. When `Off`, access to all timetables is disabled
+  * Provide a General `Notice` message for all timetables, mandatory when the General toggle is `Off`, optional otherwise
+
+- Student `HP`
+  * Toggle the Student `On/Off` status for the Student timetables. When `Off`, access to Student timetables is disabled
+  * Provide a Student `Notice` message for the Student timetables, mandatory when the specific toggle is `Off`, optional otherwise
+
+- Draft `MP`
+  * Toggle the Draft `On/Off` status for the Draft mode. The General and Student toggles must be both `Off` when switching the Draft toggle to `Off`, providing access to the Lectures, Venues, Departments timetables only to Academic Departments, Timetable Staff and System Administrators. This is allow the authorised pesonnell to review the draft version of the timetables. This depends on the information available from the SSO account.
+
+- Sync Now `HP`
+  * This is an on-demand button to manually trigger the syncronisation between the several timetable data sources and the Timetable Viewer staging area. Once synced, the staging data is automatically normalised and stored into the live Timetable Viewer database, ready for consumption.
+
+- Suspend Sync `HP`
+  * This is an on-demand button to manually suspend the automated syncronisation between the several timetable data sources and the Timetable Viewer staging area. This allows the Timetables Staff to freeze the timetable data.
+
+- Sync Logs + Rollback `MP`
+  * Logs of scheduled and on-demand sync precesses with the timestamp and status information. Each record features the option to rollback the timetable data to the selected point in time.
+
