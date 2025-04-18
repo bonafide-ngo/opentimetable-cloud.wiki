@@ -7,7 +7,7 @@ List of `todo` items pending consideration:
   - `DONE` - `LP`
 * Decide on Admin Panel main requirements
   - `DONE` - see Functional Specifications
-* Decide on timetable embedding/linking (i.e. see Workbench/StudentDesk)
+* Decide on timetable embedding/linking (see Course Viewer)
   - `DONE` - KIS apply
 * Decide on Data Architecture
   - `DONE` - `Option 4. GET - Syn` is preferable
