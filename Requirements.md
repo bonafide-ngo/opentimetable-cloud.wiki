@@ -7,7 +7,7 @@ The project will operate as an interactive application, dynamically generating c
 
 **Steward obs.**
 - Client Framework: Bootstrap will be used for developing the client-side framework.
-- API-Based Services: Web services will be implemented using APIs to ensure robust data handling.
+- API-Based Services: Web services will be implemented using standard APIs (JSON-RPC and REST).
 - Ajax Interface: An interactive Ajax interface will be enabled to enhance user experience.
 
 **Sponsor obs.**
@@ -17,7 +17,7 @@ The project will operate as an interactive application, dynamically generating c
 The application must be capable of reading from various types of data sources.
 
 **Steward obs.**
-- Universal Data Interface: A universal data interface is required to normalize non-standard data feeds and sources, ensuring compatibility and reliability.
+- Universal Data Interface: A universal data interface is required to normalize non-standard data feeds and sources, ensuring compatibility and reliability. Provide standard support for [OTF - Open Timetable Format](https://github.com/bonafide-ngo/opentimetable-standard).
 
 **Sponsor obs.**
 - Risk Minimization: The system should enable the integration of timetables from non-standard data sources while minimizing the risks associated with unconventional data changes.
@@ -29,13 +29,12 @@ The application must meet the accessibility standard [WCAG 2.1](https://www.w3.o
 The application must support a multilingual user interface. The system will default to the browser's language setting, but users must be able to change and retain their preferred language.
 
 **Steward obs.**
-- Registered users (i.e., students, staff, administrators) will be able to save their preferred language in their profile.
-- Public users (i.e., prospective students, parents) will be able to retain their chosen language using an essential cookie.
+- Users will be able to retain their chosen language using an essential cookie.
 - English will serve as the system's default and fallback language, as well as the basis for translation into additional languages.
 - Ideally, the application should enable a multilingual data source aligned with the selected user interface.
 
 **Sponsor obs.**
-- Initially, the system will require support for English and Irish `HP`. Further languages can be considered `LP`.
+- Initially, the system will require support for English (en) and Irish (ga) `HP`. Further languages can be considered `LP`.
 - Although providing a multilingual user interface is mandatory, the system must be flexible enough to accommodate a single neutral language for the data source (i.e., English only). For example, courses, venues, and departments may have a single name that remains consistent across the educational institute.
 
 ## Landing page `HP`
@@ -66,8 +65,8 @@ The Venues timetable allows a public user to search the timetable by venue. The 
 The Departments timetable allows a public user to search the timetable by department. The selection criteria is driven by a multi-step process in a hierarchical order:
 - **Step 1** - Select Department(s)
 - **Step 2** - Select Course(s)
-- **Step 3** - Select Programme(s)
-- **Step 4** - Select Period(s) (All / Semesters / Weeks)
+- **Step 3** - Select Period(s) (All / Semesters / Weeks)
+- **Step 4** - Select Modules(s)
 
 ## Students `HP`
 The Students timetable is a personalized timetable. The student is required to login using their SSO credentials. The selection criteria is driven by a single-step process:
@@ -77,13 +76,14 @@ The Students timetable is a personalized timetable. The student is required to l
 - A future enhancement for the application is to expand its capabilities to support personalized entries. This could include recording tutorials, practicals, sports, and social activities, allowing students to have a comprehensive and customized timetable. By incorporating these rich features into the mobile app, Open Timetable Cloud would become the central calendar hub for students, seamlessly integrating their academic, extracurricular, and personal schedules. This enhancement would not only improve user experience but also foster better time management and organization for students, making it an indispensable tool in their daily lives.
 
 **Sponsor obs.**
-- The period should default to the current week of the year without auto-generating the timetable.
+- If possiible the period should default to the current week of the year and auto-generate the relevant timetable.
 
 ## Timetable `HP`
 The timetable will be displayed as a weekly calendar with hourly timeslots, optimized for both desktop and mobile devices.
 
 **Steward obs.**
-- A mobile-first approach is recommended due to the predominance of mobile traffic.
+- A mobile-first approach (aka Compact View) is recommended due to the predominance of mobile traffic.
+- A traditional wide table rendering, supporitng screen scrolling, will also be provided (aka Full Week) 
 
 **Sponsor obs.**
 - A Monday to Friday calendar with hourly slots is recommended.
@@ -121,7 +121,7 @@ Allow Admin users to enable a Draft View, where data is sourced from a staging e
 Implement a `Management` interface with access restricted to the Timetable Staff and System Administrators only. This interface will be used to monitor the system and configure the timetable application forma. business prospective, as required in due course, such as enabling/disabling the access to timetable features and setting custom messages / notifications.
 
 **Steward obs.**
-- A simple system administration approach is recommended, as configuration changes are infrequent. Suggesting to follow a ticketing-approach, where the organisation can log their change request with the relevant support service (Admin) for managing infrequent changes.
+- A simple system administration approach is recommended, as configuration changes are infrequent.
 
 **Sponsor obs.**
 - A management interface would be ideal, but a trade off between semplicity, cost and effictiveness must be found.
