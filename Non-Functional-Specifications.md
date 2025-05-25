@@ -76,7 +76,7 @@ The system can integrate with several analytical tools to automatically compile 
 Open Timetable Cloud is a versatile `White-Label` product, offering full configurability and customization options, ideal for deployment as a SaaS solution. Its front-end interface seamlessly adapts to any style guide through `SCSS` compilation, ensuring cohesive branding and user experience. System settings are easily adjusted using `JSON` configuration, allowing administrators to tailor the application to specific requirements and preferences. This flexibility not only enhances usability but also supports efficient integration into diverse operational environments.
 
 ## Security `HP`
-The system includes several mandatory security features: `SSL/TLS`, `SSH`, `SSO`, `Encryption At-Rest`, `Data Anonymization` and advanced `CSF Firewall` for login, intrusion and flood detection at the server level. Additional security measures (i.e. protection against `DDoS` attacks)  can be adopted at the infrastructure level, especially when availing of a Cloud or SaaS deployment.
+The system should included several security features such as `SSL/TLS`, `SSH`, `SSO`, `Data Anonymization`, `Firewall`, `DDOS/WAF` protection. Additional security measures can also be adopted, especially when availing of a Cloud or SaaS deployment.
 
 ## Privacy / GDPR `HP`
 
