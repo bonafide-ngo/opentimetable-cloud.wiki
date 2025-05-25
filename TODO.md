@@ -1,7 +1,7 @@
 [Home](Home) / [TODO](TODO)
 
 List of `todo` items pending consideration:
-* Review attributes for SAML Assertion / Groups in SSO configuration for identifying user privileges. 
+* Review attributes for Assertion / Groups in SSO configuration for identifying user privileges. 
   - `DONE` - usage of Groups confirmed
 * Decide on limiting access to Venue Timetables for registered users only (i.e. students, staff, admin)
   - `DONE` - `LP`
