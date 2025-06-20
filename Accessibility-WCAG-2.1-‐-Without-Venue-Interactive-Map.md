@@ -1,4 +1,4 @@
-[Home](Home) / [Accessibility WCAG 2.1](Accessibility-WCAG-2.1)
+[Home](Home) / [Accessibility WCAG 2.1 - Without Venue Interactive Map](Accessibility-WCAG-2.1-‐-Without-Venue-Interactive-Map)
 
 This document provides a reference to the **[Accessibility Requirements WCAG 2.1](https://www.w3.org/TR/WCAG21/)** up to **Level AA** for the **OpenTimetable Cloud** application:
 * **91%** (71/78 requirements) ![Capture](https://user-images.githubusercontent.com/53212047/83754181-713cbb00-a663-11ea-821a-a60f61ed6059.PNG) `COMPLIANT` or ![Capture](https://user-images.githubusercontent.com/53212047/83755482-8fa3b600-a665-11ea-92ab-48f89511c0bb.PNG) `NOT APPLICABLE`.
