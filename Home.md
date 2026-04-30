@@ -5,6 +5,7 @@
 * [Functional Specifications](Functional-Specifications)
 * [Non Functional Specifications](Non-Functional-Specifications)
 * [Accessibility WCAG 2.1](Accessibility-WCAG-2.1)
+* [Accessibility WCAG 2.1 ‐ Without Venue Interactive Map](Accessibility-WCAG-2.1-‐-Without-Venue-Interactive-Map)
 * [Data Architecture](Data-Architecture)
 * [Data Model](Data-Model)
 * [TODO](TODO)
