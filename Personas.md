@@ -3,8 +3,8 @@
 The following Personas have been identified to support a healthy and user-centric design of the application:
 - [Public user](#Public-user)
 - [Student](#Student)
-- [Business Staff](#Business-Staff)
-- [Management Staff](#Management-Staff)
+- [Academic Departments](#Academic-Departments)
+- [Timetable Staff](#Timetable-Staff)
 - [System Administrator](#System-Administrator) 
 
 ## Public User
