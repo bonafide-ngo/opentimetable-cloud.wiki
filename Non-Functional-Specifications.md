@@ -30,9 +30,11 @@ Open Timetable Cloud is designed on the following tiers:
 ## Availability `HP`
 The system is optimised to run in virtual environments, preferably availing of a Software-as-a-Service (SaaS) offering, to minimize any availability issues.
 
-Open Timetable Cloud is not classified as a `Mission Critical` system, therefore a `High Availability` configuration is desirable and a `Continuous Availability` is only optional. The `Client tier`, `Server tier` and `Cache tier` can eventually be configured to run in a distributed environment, for example availing of a Load Balancer for continuous availability. The `Database tier` can also be configured to run with automatic failover for continuous availability.
+Configuring Open Timetable Cloud for **High Availability (HA)** is the recommended approach because it provides a good balance between cost, reliability, and operational complexity. It offers a strong benefit-to-cost ratio while meeting typical `Recovery Point Objective` (RPO) and `Recovery Time Objective` (RTO) requirements.
 
-Configuring Open Timetable Cloud for high availability is recommended to obtain a high `benefit / cost` ratio in relation to `Recovery Point Objective` (RPO) and `Recovery Time Objective` (RTO). While Continuous Availability may sound more robust than High Availability, it often entails higher costs, increased maintenance, and greater risk of misconfiguration. When weighed against its non-mission-critical aspects, the trade-offs may not justify its implementation.
+Although **Continuous Availability (CA)** may appear to be a more resilient solution, it usually comes with significantly higher infrastructure costs, greater operational complexity, more maintenance effort, and a higher risk of configuration errors. For most Open CourseTimetableCloud deployments, these additional costs and risks are unlikely to provide enough practical benefit, especially since the platform is not typically considered a mission-critical system.
+
+One important exception is when an organization deploys Open Timetable Cloud together with [Open Course Cloud](https://github.com/bonafide-ngo/opencourse-cloud/). In this scenario, it may be beneficial to optimize the overall architecture by sharing parts of the infrastructure, such as the `Client tier`, `Server tier`, and, where appropriate, the `Cache tier`, across both applications in a distributed environment. This shared architecture can reduce infrastructure costs, simplify resource management, and make it more practical to adopt selected Continuous Availability techniques where they provide measurable value.
 
 ### Recovery Time Objectives (RTO)
 
