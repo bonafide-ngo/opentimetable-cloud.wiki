@@ -98,4 +98,4 @@ Open Timetable Cloud respects the personal privacy rights and it does not, as a 
 The system is based on modules and features that can be easily enabled or disabled simply through configuration.
 Modularity allows the system to be extended minimizing the risk of compromising any of the existing features.
 
-Open Timetable Cloud can be used out of the box and has the distinct advantage to be distributed under the **Open Source** [AGPL-3.0 Licence](https://github.com/bonafide-ngo/timetable-viewer/?tab=AGPL-3.0-1-ov-file#readme). This allows anybody to inspect, review and assess the source code, as well as to change, fix and distribute it following the licence agreement.
+Open Timetable Cloud can be used out of the box and has the distinct advantage to be distributed under the **Open Source** [AGPL-3.0 Licence](https://github.com/bonafide-ngo/opentimetable-cloud/?tab=AGPL-3.0-1-ov-file#readme). This allows anybody to inspect, review and assess the source code, as well as to change, fix and distribute it following the licence agreement.
