@@ -31,7 +31,7 @@ A consistent footer is provided across all system pages. The footer provides 5 c
 - Stewardship 
   * Link
 
-## Landing Page `HP`
+## Landing Page / Home `HP`
 
 The Landing Page, aka Home, is the main entry point to the application. It provides the main navigation menu with easily and intuitive selectable cards, allowing users to understand the available timetable options:
 
