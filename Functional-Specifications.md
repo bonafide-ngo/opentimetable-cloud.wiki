@@ -14,26 +14,20 @@ A consistent header is provided across all system pages. The header provides 3 c
 
 A consistent footer is provided across all system pages. The footer provides 5 content types, each of them having a configurable list of links. Examples:
 
-- Logo 
-- Legal
+- About
   * Link to the institutional website
+  * Campus Map
   * Privacy Policy
   * License
 - Timetables
   * Lectures
-  * Venues
-  * Departments
   * Student
+  * Departments
+  * Venues
 - Support
   * Contact us
   * Report a bug
-  * Open Source code
-- Follow us 
-  * Facebook
-  * Twitter
-  * LinkedIn
-  * YouTube
-  * (Others...)
+  * Open Source Repository
 - Stewardship 
   * Link
 
