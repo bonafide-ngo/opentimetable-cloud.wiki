@@ -138,15 +138,15 @@ Implement an `Admin` interface with access restricted to system administrators o
 Implementing an automated reporting system to inform about the health status of the system, including the prompt notification of issues.
 Get indepth analytics about the usage of the app, trends and behavious. Consider integrating a cookie-less analytics system to optimise reporting and minize the impact on user privacy and GDPR implications.
 
-- Ability to access raw data from Tracing `HP`
+- Ability to access raw data from Tracing `LP`
 - Build automated outputs (eg. graphs) reporting `LP`
 - Integration of data back to Sponsor's environment `LP` 
 
-## Analytics
+### Analytics
 Evaluating the implementation of a cookie-less analytics service is crucial for monitoring the usage of the timetable application. 
 
-- GoAccess `HP` (not avaialble in a load balanced environment or for a continuous availability architecture)
-- Matomo `LP`
+- GoAccess `LP` (not avaialble in a load balanced environment or for a continuous availability architecture)
+- Matomo `HP`
 
 **Sponsor obs.**
 - Privacy Compliance: By not relying on cookies, the service aligns with GDPR and other privacy regulations, ensuring users' personal data is protected.
