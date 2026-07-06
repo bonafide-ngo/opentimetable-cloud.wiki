@@ -145,7 +145,7 @@ Get indepth analytics about the usage of the app, trends and behavious. Consider
 ## Analytics
 Evaluating the implementation of a cookie-less analytics service is crucial for monitoring the usage of the timetable application. 
 
-- GoAccess `HP`
+- GoAccess `HP` (not avaialble in a load balanced environment or for a continuous availability architecture)
 - Matomo `LP`
 
 **Sponsor obs.**
